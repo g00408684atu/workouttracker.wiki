@@ -4,3 +4,4 @@ Overview.This workout tracking website allows users to manage their workouts eff
 
 Edit Workouts You can update any workout's details by: Edit Workout via the Update button on a specific workout. Updating the workout's title, reps, sets, image, or muscle group. Clicking the Save button to apply changes.
 
+Delete Workouts You can delete any workout by clicking the Delete button next to the workout you wish to remove. Deleted workouts are removed permanently.
